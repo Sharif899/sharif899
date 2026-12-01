@@ -2,7 +2,7 @@
 
 **Senior AI Evaluator & Trainer | LLM Evaluation, RLHF & QA | Software Engineer | Ph.D., Data Science**
 
-Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model evaluation and AI training data. I evaluate LLM responses for factual accuracy, reasoning, instruction-following and safety, design evaluation datasets and scoring frameworks, and build the software behind them. Since 2019 at iMerit, promoted to Annotation QA Reviewer, I have evaluated 12,000+ LLM responses across 8+ projects at a 97% quality rating; since 2020 at Databricks I have built evaluation pipelines supporting 75,000+ LLM test cases. I am also a Senior Software Engineer at Seamfix, building identity verification, KYC and digital onboarding systems.
+Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model evaluation and AI training data. I evaluate LLM responses for factual accuracy, reasoning, instruction-following and safety, design evaluation datasets and scoring frameworks, and build the software behind them. Since 2019 at iMerit, promoted to Annotation QA Reviewer, I have evaluated 12,000+ LLM responses across 8+ projects at a 99% quality rating; since 2020 at Databricks I have built evaluation pipelines supporting 75,000+ LLM test cases. I am also a Senior Software Engineer at Seamfix, building identity verification, KYC and digital onboarding systems.
 
 - 📄 **CV:** [github.com/Sharif899/cv](https://github.com/Sharif899/cv) · [Download CV (PDF)](https://github.com/Sharif899/cv/blob/main/sherif-olabode-cv.pdf)
 - 💻 Portfolio: https://0xninofi.vercel.app
