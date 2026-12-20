@@ -6,6 +6,7 @@ Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model 
 
 - 📄 **CV:** [github.com/Sharif899/cv](https://github.com/Sharif899/cv) · [Download CV (PDF)](https://github.com/Sharif899/cv/blob/main/sherif-olabode-cv.pdf)
 - 💻 Portfolio: https://0xninofi.vercel.app
+- 🛡️ TryHackMe: https://tryhackme.com/p/sherifolabode
 - 🔗 LinkedIn: https://linkedin.com/in/sherif-olabode-128306415
 - 📬 Email: sharifninolee@gmail.com
 - 🌍 Based in Nigeria, working remotely
@@ -32,6 +33,10 @@ Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model 
 - ISTQB Certified Tester – AI Testing (CT-AI v2.0), Jan 2026
 - Google Cloud Professional Machine Learning Engineer, Jul 2025
 - AWS Certified Machine Learning Engineer – Associate, Feb 2025
+
+## Security proof
+
+TryHackMe public profile verified 20 Dec 2026: [sherifolabode](https://tryhackme.com/p/sherifolabode), rank 0x5 Visionary, Top 20 percent, Bronze league, 252 questions answered, capability score 34, 16 rooms completed and First Four badge earned. No path certificate yet.
 
 ---
 
