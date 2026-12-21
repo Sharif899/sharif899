@@ -12,6 +12,24 @@ Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model 
 - 🌍 Based in Nigeria, working remotely
 - 📬 Open to freelance projects, startup collaborations and remote opportunities
 
+
+## Start Here
+
+Real open source work with merged external contributors, honest numbers and tests you can run.
+
+1. [StockVault](https://github.com/Sharif899/stockvault) inventory, orders, payments and audit proof. 22438 production lines and 307 tests.
+2. [evalforgeservice](https://github.com/Sharif899/evalforgeservice) LLM evaluation with blind review and calibration. 185 tests and merged contributors.
+3. [WorldwideGigs](https://github.com/Sharif899/worldwidegigs) 215 live AI roles with honest eligibility labels.
+4. [ClaimProof](https://github.com/Sharif899/claimproof) check every claim before you publish.
+5. [TempTrail](https://github.com/Sharif899/temptrail) prove the cold chain held.
+6. [ShipGate](https://github.com/Sharif899/shipgate) release readiness checks with evidence.
+
+If a project helps you learn, build or ship, star that repo. Stars help other builders find useful work and tell me which projects to improve first. Scoped issues labelled `good first issue` are open across the flagships.
+
+## Services
+
+Paid help available. AI evaluation audits, StockVault setup and staff training, and niche job board builds. Contact sherifolabode@gmail.com with your goal and timeline.
+
 ---
 
 ## Experience
