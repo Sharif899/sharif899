@@ -123,3 +123,17 @@ I use AI coding assistants daily and verify their output the same way I verify a
 - Email: sharifninolee@gmail.com
 - LinkedIn: https://linkedin.com/in/sherif-olabode-128306415
 - Portfolio: https://0xninofi.vercel.app
+
+
+### Proof
+
+| Project | Proof |
+| --- | --- |
+| WorldwideGigs | 250 |
+| StockVault | 22,438 lines and 307 tests |
+| evalforge | 185 passed |
+| ClaimProof | 13 |
+| TempTrail | 20 |
+| ShipGate | 41 |
+
+Contact: sherifolabode@gmail.com
