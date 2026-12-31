@@ -19,10 +19,10 @@ Real open source work with merged external contributors, honest numbers and test
 
 1. [evalforgeservice](https://github.com/Sharif899/evalforgeservice) live LLM evaluation service with blind review and calibration. 300 tasks across 9 suites and 308 tests.
 2. [StockVault](https://github.com/Sharif899/stockvault) inventory, orders, payments and audit proof. 22,438 production lines and 307 tests.
-3. [mlevaluationtoolkit](https://github.com/Sharif899/mlevaluationtoolkit) machine learning evaluation toolkit with measured reports. 6,091 lines and 373 tests.
-4. [WorldwideGigs](https://github.com/Sharif899/worldwidegigs) 315 live AI roles with honest eligibility labels.
-5. [HeightVentures](https://github.com/Sharif899/HeightVentures) live frozen food ordering site with cart, WhatsApp checkout and owner admin.
-6. [ShieldProof](https://github.com/Sharif899/ShieldProof) security proof with measured checks. 5,901 production lines and 77 tests.
+3. [mlevaluationtoolkit](https://github.com/Sharif899/mlevaluationtoolkit) live at [sharif899.github.io/mlevaluationtoolkit](https://sharif899.github.io/mlevaluationtoolkit/), machine learning evaluation toolkit with measured reports. 6,091 lines and 373 tests.
+4. [WorldwideGigs](https://github.com/Sharif899/worldwidegigs) live at [worldwidegigs.vercel.app](https://worldwidegigs.vercel.app), 315 live AI roles with honest eligibility labels.
+5. [HeightVentures](https://github.com/Sharif899/HeightVentures) live at [heightventures.vercel.app](https://heightventures.vercel.app), live frozen food ordering site with cart, WhatsApp checkout and owner admin.
+6. [ShieldProof](https://github.com/Sharif899/ShieldProof) live at [sharif899.github.io/ShieldProof](https://sharif899.github.io/ShieldProof/), security proof with measured checks. 5,901 production lines and 77 tests.
 
 If a project helps you learn, build or ship, star that repo. Stars help other builders find useful work and tell me which projects to improve first. Scoped issues labelled `good first issue` are open across the flagships.
 
@@ -54,7 +54,7 @@ Paid help available. AI evaluation audits, StockVault setup and staff training, 
 
 ## Security proof
 
-TryHackMe public profile verified 20 Dec 2026: [sherifolabode](https://tryhackme.com/p/sherifolabode), rank 0x5 Visionary, Top 20 percent, Bronze league, 252 questions answered, capability score 34, 16 rooms completed and First Four badge earned. No path certificate yet.
+TryHackMe public profile verified 21 Dec 2026: [sherifolabode](https://tryhackme.com/p/sherifolabode), rank 0x6 Voyager, Top 20 percent, Bronze league, 352 questions answered, capability score 34, 21 rooms completed and First Four and Webbed badges earned. No path certificate yet.
 
 ---
 
@@ -66,31 +66,31 @@ Hosted LLM evaluation service: submit a model, get scored, and appear on a publi
 
 ### 2. [shipgate](https://github.com/Sharif899/shipgate)
 
-ShipGate checks Jira issue readiness with evidence, built for Codegeist 2026. It scores whether an issue is ready to ship, shows the evidence for every point, and caps the score at 49 when a blocking gap is found, so a well-written issue cannot outscore a missing requirement. A complete issue scores 94; one with a blocker is capped at 49. Rovo and MCP integrations included, 33 tests, and a [demo video](https://github.com/Sharif899/shipgate#demo-video).
+ShipGate checks Jira issue readiness with evidence, built for Codegeist 2026. It scores whether an issue is ready to ship, shows the evidence for every point, and caps the score at 49 when a blocking gap is found, so a well-written issue cannot outscore a missing requirement. A complete issue scores 94; one with a blocker is capped at 49. Rovo and MCP integrations included, 41 tests, and a [demo video](https://github.com/Sharif899/shipgate#demo-video).
 
 **Tech:** Atlassian Forge, Rovo, MCP, Jira
 
 ### 3. [voicehelpdesk](https://github.com/Sharif899/voicehelpdesk)
 
-Twilio voice help desk in English, Yoruba and Nigerian Pidgin, with cited, grounded answers. Callers ask by phone and hear answers drawn from a knowledge base, with the source cited rather than invented, so support reaches people in the language they actually speak. 18 tests.
+Twilio voice help desk in English, Yoruba and Nigerian Pidgin, with cited, grounded answers. Callers ask by phone and hear answers drawn from a knowledge base, with the source cited rather than invented, so support reaches people in the language they actually speak. 31 tests.
 
 **Tech:** Twilio Voice, speech recognition and synthesis, retrieval with citations
 
 ### 4. [evalscore](https://github.com/Sharif899/evalscore)
 
-Paid Solana RPC evaluation endpoint: an x402 paywall in front of a Solana RPC reliability and latency scoring service, with an Anchor program recording scores on-chain. Built across Week 1 and Week 2, covering the payment flow, the scoring service and the on-chain record.
+Paid Solana RPC evaluation endpoint: an x402 paywall in front of a Solana RPC reliability and latency scoring service, with an Anchor program recording scores on-chain. Built across Week 1 and Week 2, covering the payment flow, the scoring service and the on chain record. 35 Python tests.
 
 **Tech:** Solana, Anchor, x402
 
 ### 5. [safetrade](https://github.com/Sharif899/safetrade)
 
-Pi-native escrow marketplace: buyers and sellers trade through escrow instead of trusting each other, with funds released only when the deal completes. 45 tests.
+Pi-native escrow marketplace: buyers and sellers trade through escrow instead of trusting each other, with funds released only when the deal completes. 48 tests.
 
 **Tech:** Pi Network, escrow payments
 
 ### 6. [pioneerdesk](https://github.com/Sharif899/pioneerdesk)
 
-PioneerDesk: a Pi-native help desk for Pioneers. Grounded answers about Pi in any language, with scam-message checks so users can tell a genuine notice from a fraudulent one.
+PioneerDesk: a Pi-native help desk for Pioneers. Grounded answers about Pi in any language, with scam message checks so users can tell a genuine notice from a fraudulent one. 67 tests.
 
 **Tech:** Pi Network, grounded retrieval, scam detection
 
@@ -129,11 +129,11 @@ I use AI coding assistants daily and verify their output the same way I verify a
 
 | Project | Proof |
 | --- | --- |
+| evalforgeservice | 300 tasks, 9 suites and 308 tests |
+| StockVault | 22,438 production lines and 307 tests |
+| mlevaluationtoolkit | 6,091 lines and 373 tests |
 | WorldwideGigs | 315 live listings |
-| StockVault | 22,438 lines and 307 tests |
-| evalforgeservice | 300 tasks and 308 tests |
-| ClaimProof | 13 |
-| TempTrail | 20 |
-| ShipGate | 41 |
+| HeightVentures | Live ordering site with owner admin |
+| ShieldProof | 5,901 production lines and 77 tests |
 
 Contact: sherifolabode@gmail.com
