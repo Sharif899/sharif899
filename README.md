@@ -17,12 +17,12 @@ Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model 
 
 Real open source work with merged external contributors, honest numbers and tests you can run.
 
-1. [StockVault](https://github.com/Sharif899/stockvault) inventory, orders, payments and audit proof. 22438 production lines and 307 tests.
-2. [evalforgeservice](https://github.com/Sharif899/evalforgeservice) LLM evaluation with blind review and calibration. 185 tests and merged contributors.
-3. [WorldwideGigs](https://github.com/Sharif899/worldwidegigs) 215 live AI roles with honest eligibility labels.
-4. [ClaimProof](https://github.com/Sharif899/claimproof) check every claim before you publish.
-5. [TempTrail](https://github.com/Sharif899/temptrail) prove the cold chain held.
-6. [ShipGate](https://github.com/Sharif899/shipgate) release readiness checks with evidence.
+1. [evalforgeservice](https://github.com/Sharif899/evalforgeservice) live LLM evaluation service with blind review and calibration. 300 tasks across 9 suites and 308 tests.
+2. [StockVault](https://github.com/Sharif899/stockvault) inventory, orders, payments and audit proof. 22,438 production lines and 307 tests.
+3. [mlevaluationtoolkit](https://github.com/Sharif899/mlevaluationtoolkit) machine learning evaluation toolkit with measured reports. 6,091 lines and 373 tests.
+4. [WorldwideGigs](https://github.com/Sharif899/worldwidegigs) 315 live AI roles with honest eligibility labels.
+5. [HeightVentures](https://github.com/Sharif899/HeightVentures) live frozen food ordering site with cart, WhatsApp checkout and owner admin.
+6. [ShieldProof](https://github.com/Sharif899/ShieldProof) security proof with measured checks. 5,901 production lines and 77 tests.
 
 If a project helps you learn, build or ship, star that repo. Stars help other builders find useful work and tell me which projects to improve first. Scoped issues labelled `good first issue` are open across the flagships.
 
@@ -60,9 +60,9 @@ TryHackMe public profile verified 20 Dec 2026: [sherifolabode](https://tryhackme
 
 ## Featured Projects
 
-### 1. [evalforgeservice](https://github.com/Sharif899/evalforgeservice), live at [evalforgeservice.vercel.app](https://evalforgeservice.vercel.app)
+### 1. [evalforgeservice](https://github.com/Sharif899/evalforgeservice), live at [evalforgeservice.onrender.com](https://evalforgeservice.onrender.com)
 
-Hosted LLM evaluation service: submit a model, get scored, and appear on a public leaderboard. EvalForge runs a fixed, versioned dataset against a submitted model and reports per-category scores with the evidence behind them, so results are comparable across models and over time. Live deployment, 117 tests.
+Hosted LLM evaluation service: submit a model, get scored, and appear on a public leaderboard. EvalForge runs a fixed, versioned dataset against a submitted model and reports per-category scores with the evidence behind them, so results are comparable across models and over time. Live deployment, 300 tasks across 9 suites and 308 tests.
 
 ### 2. [shipgate](https://github.com/Sharif899/shipgate)
 
@@ -129,9 +129,9 @@ I use AI coding assistants daily and verify their output the same way I verify a
 
 | Project | Proof |
 | --- | --- |
-| WorldwideGigs | 250 |
+| WorldwideGigs | 315 live listings |
 | StockVault | 22,438 lines and 307 tests |
-| evalforge | 185 passed |
+| evalforgeservice | 300 tasks and 308 tests |
 | ClaimProof | 13 |
 | TempTrail | 20 |
 | ShipGate | 41 |
