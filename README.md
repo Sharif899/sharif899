@@ -8,7 +8,7 @@ Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model 
 - 💻 Portfolio: https://0xninofi.vercel.app
 - 🛡️ TryHackMe: https://tryhackme.com/p/sherifolabode
 - 🔗 LinkedIn: https://linkedin.com/in/sherif-olabode-128306415
-- 📬 Email: sharifninolee@gmail.com
+- 📬 Email: sherifolabode@gmail.com
 - 🌍 Based in Nigeria, working remotely
 - 📬 Open to freelance projects, startup collaborations and remote opportunities
 
