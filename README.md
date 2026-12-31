@@ -45,8 +45,8 @@ Paid help available. AI evaluation audits, StockVault setup and staff training, 
 
 ## Education & Certifications
 
-- **Ph.D., Data Science**, Obafemi Awolowo University, 2019
-- **M.Sc., Data Science and Artificial Intelligence**, Ladoke Akintola University of Technology, 2015
+- **Ph.D., Data Science**, Obafemi Awolowo University, 2023–2025
+- **M.Sc., Data Science and Artificial Intelligence**, Ladoke Akintola University of Technology, 2014–2016
 - **B.Sc., Computer Science**, Obafemi Awolowo University, 2011
 - ISTQB Certified Tester – AI Testing (CT-AI v2.0), Jan 2026
 - Google Cloud Professional Machine Learning Engineer, Jul 2025
