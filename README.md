@@ -2,13 +2,13 @@
 
 **Senior AI Evaluator & Trainer | LLM Evaluation, RLHF & QA | Software Engineer | Ph.D., Data Science**
 
-Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model evaluation and AI training data. I evaluate LLM responses for factual accuracy, reasoning, instruction-following and safety, design evaluation datasets and scoring frameworks, and build the software behind them. Since 2019 at iMerit, promoted to Annotation QA Reviewer, I have evaluated 12,000+ LLM responses across 8+ projects at a 99% quality rating; since 2020 at Databricks I have built evaluation pipelines supporting 75,000+ LLM test cases. I am also a Senior Software Engineer at Seamfix, building identity verification, KYC and digital onboarding systems.
+Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model evaluation and AI training data. I evaluate LLM responses for factual accuracy, reasoning, instruction-following and safety, design evaluation datasets and scoring frameworks, and build the software behind them. At iMerit since 2019 and promoted to Annotation QA Reviewer, I have since 2023 evaluated 12,000+ LLM responses across 8+ projects at a 99% quality rating; at Databricks since 2020, I build evaluation pipelines and since 2024 have designed datasets and scoring frameworks supporting 75,000+ LLM test cases. I am also a Senior Software Engineer at Seamfix, building identity verification, KYC and digital onboarding systems.
 
 - 📄 **CV:** [github.com/Sharif899/cv](https://github.com/Sharif899/cv) · [Download CV (PDF)](https://github.com/Sharif899/cv/blob/main/sherif-olabode-cv.pdf)
 - 💻 Portfolio: https://0xninofi.vercel.app
 - 🛡️ TryHackMe: https://tryhackme.com/p/sherifolabode
 - 🔗 LinkedIn: https://linkedin.com/in/sherif-olabode-128306415
-- 📬 Email: sherifolabode@gmail.com
+- 📬 Email: sharifninolee@gmail.com
 - 🌍 Based in Nigeria, working remotely
 - 📬 Open to freelance projects, startup collaborations and remote opportunities
 
@@ -28,7 +28,7 @@ If a project helps you learn, build or ship, star that repo. Stars help other bu
 
 ## Services
 
-Paid help available. AI evaluation audits, StockVault setup and staff training, and niche job board builds. Contact sherifolabode@gmail.com with your goal and timeline.
+Paid help available. AI evaluation audits, StockVault setup and staff training, and niche job board builds. Contact sharifninolee@gmail.com with your goal and timeline.
 
 ---
 
@@ -37,7 +37,7 @@ Paid help available. AI evaluation audits, StockVault setup and staff training, 
 - **AI Trainer & Annotation QA Reviewer, iMerit** | Remote, Freelance | 2019–Present
   LLM evaluation and RLHF, pairwise preference comparisons, adversarial prompts, rubric design, annotation QA and calibration. Promoted from AI Annotator to QA Reviewer after one year.
 - **AI Evaluation Engineer, Databricks** | Remote, Part-time | Jul 2020–Present
-  Python evaluation pipelines for 20+ ML models, evaluation datasets and scoring frameworks for 75,000+ LLM test cases, automated testing with SQL, Apache Spark and MLflow.
+  Python evaluation pipelines for 20+ ML models; since 2024, evaluation datasets and scoring frameworks for 75,000+ LLM test cases; automated testing with SQL, Apache Spark and MLflow.
 - **Senior Software Engineer, Seamfix Nigeria** | Lagos | 2020–Present
   Backend services for identity verification, KYC and digital onboarding in Java, Spring Boot, Python and PostgreSQL. Promoted to Senior in 2022; mentored 80+ interns.
 - **AI Training Expert, micro1, Runway Annotations Project** | Remote
@@ -136,4 +136,4 @@ I use AI coding assistants daily and verify their output the same way I verify a
 | HeightVentures | Live ordering site with owner admin |
 | ShieldProof | 5,901 production lines and 77 tests |
 
-Contact: sherifolabode@gmail.com
+Contact: sharifninolee@gmail.com
