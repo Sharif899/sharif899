@@ -8,7 +8,7 @@ Senior AI Evaluator & Trainer with a Ph.D. in Data Science and 7 years in model 
 - 💻 Portfolio: https://0xninofi.vercel.app
 - 🛡️ TryHackMe: https://tryhackme.com/p/sherifolabode
 - 🔗 LinkedIn: https://linkedin.com/in/sherif-olabode-128306415
-- 📬 Email: sharifninolee@gmail.com
+- 📬 Email: sherifolabode@gmail.com
 - 🌍 Based in Nigeria, working remotely
 - 📬 Open to freelance projects, startup collaborations and remote opportunities
 
@@ -28,7 +28,7 @@ If a project helps you learn, build or ship, star that repo. Stars help other bu
 
 ## Services
 
-Paid help available. AI evaluation audits, StockVault setup and staff training, and niche job board builds. Contact sharifninolee@gmail.com with your goal and timeline.
+Paid help available. AI evaluation audits, StockVault setup and staff training, and niche job board builds. Contact sherifolabode@gmail.com with your goal and timeline.
 
 ---
 
@@ -120,7 +120,7 @@ I use AI coding assistants daily and verify their output the same way I verify a
 
 ## Contact
 
-- Email: sharifninolee@gmail.com
+- Email: sherifolabode@gmail.com
 - LinkedIn: https://linkedin.com/in/sherif-olabode-128306415
 - Portfolio: https://0xninofi.vercel.app
 
@@ -136,4 +136,4 @@ I use AI coding assistants daily and verify their output the same way I verify a
 | HeightVentures | Live ordering site with owner admin |
 | ShieldProof | 5,901 production lines and 77 tests |
 
-Contact: sharifninolee@gmail.com
+Contact: sherifolabode@gmail.com
